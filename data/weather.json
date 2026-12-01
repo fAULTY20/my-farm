@@ -1,64 +1,49 @@
 {
- "generated_at": "2026-11-30T10:02:15+05:30",
+ "generated_at": "2026-12-01T05:52:52+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
   "lon": 78.276403
  },
- "today": "2026-11-30",
+ "today": "2026-12-01",
  "current": {
-  "temp_c": 26.2,
-  "humidity_pct": 66,
-  "wind_kmh": 10.0,
+  "temp_c": 21.1,
+  "humidity_pct": 95,
+  "wind_kmh": 4.5,
   "rain_now_mm": 0.0,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
  },
  "today_summary": {
-  "date": "2026-11-30",
-  "weekday_en": "Monday",
-  "weekday_ta": "திங்கள்",
+  "date": "2026-12-01",
+  "weekday_en": "Tuesday",
+  "weekday_ta": "செவ்வாய்",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 28.5,
-  "tmin": 20.8,
-  "rain_mm": 0.0,
-  "rain_prob": 0,
-  "wind_kmh": 16.0,
-  "et0_mm": 4.3,
-  "weather_en": "Partly cloudy",
-  "weather_ta": "பகுதி மேகமூட்டம்"
+  "tmax": 29.3,
+  "tmin": 21.0,
+  "rain_mm": 1.4,
+  "rain_prob": 50,
+  "wind_kmh": 15.7,
+  "et0_mm": 3.65,
+  "weather_en": "Drizzle",
+  "weather_ta": "தூறல்"
  },
  "forecast": [
-  {
-   "date": "2026-11-30",
-   "weekday_en": "Monday",
-   "weekday_ta": "திங்கள்",
-   "is_forecast": true,
-   "is_today": true,
-   "tmax": 28.5,
-   "tmin": 20.8,
-   "rain_mm": 0.0,
-   "rain_prob": 0,
-   "wind_kmh": 16.0,
-   "et0_mm": 4.3,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
-  },
   {
    "date": "2026-12-01",
    "weekday_en": "Tuesday",
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
-   "is_today": false,
-   "tmax": 28.8,
-   "tmin": 20.4,
-   "rain_mm": 8.0,
-   "rain_prob": 65,
-   "wind_kmh": 20.2,
-   "et0_mm": 3.38,
-   "weather_en": "Rain",
-   "weather_ta": "மழை"
+   "is_today": true,
+   "tmax": 29.3,
+   "tmin": 21.0,
+   "rain_mm": 1.4,
+   "rain_prob": 50,
+   "wind_kmh": 15.7,
+   "et0_mm": 3.65,
+   "weather_en": "Drizzle",
+   "weather_ta": "தூறல்"
   },
   {
    "date": "2026-12-02",
@@ -66,12 +51,12 @@
    "weekday_ta": "புதன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.4,
-   "tmin": 22.8,
-   "rain_mm": 11.4,
-   "rain_prob": 100,
-   "wind_kmh": 16.3,
-   "et0_mm": 2.6,
+   "tmax": 29.6,
+   "tmin": 23.0,
+   "rain_mm": 8.8,
+   "rain_prob": 97,
+   "wind_kmh": 18.1,
+   "et0_mm": 2.65,
    "weather_en": "Thunderstorm",
    "weather_ta": "இடியுடன் கூடிய மழை"
   },
@@ -81,12 +66,12 @@
    "weekday_ta": "வியாழன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.5,
-   "tmin": 22.5,
-   "rain_mm": 7.9,
-   "rain_prob": 95,
-   "wind_kmh": 19.4,
-   "et0_mm": 2.46,
+   "tmax": 28.2,
+   "tmin": 22.4,
+   "rain_mm": 7.8,
+   "rain_prob": 89,
+   "wind_kmh": 19.8,
+   "et0_mm": 2.5,
    "weather_en": "Rain",
    "weather_ta": "மழை"
   },
@@ -96,14 +81,14 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.4,
-   "tmin": 22.5,
-   "rain_mm": 12.6,
-   "rain_prob": 86,
-   "wind_kmh": 20.9,
-   "et0_mm": 2.53,
-   "weather_en": "Thunderstorm",
-   "weather_ta": "இடியுடன் கூடிய மழை"
+   "tmax": 28.1,
+   "tmin": 22.6,
+   "rain_mm": 12.5,
+   "rain_prob": 83,
+   "wind_kmh": 20.7,
+   "et0_mm": 2.32,
+   "weather_en": "Rain",
+   "weather_ta": "மழை"
   },
   {
    "date": "2026-12-05",
@@ -111,12 +96,12 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 26.8,
-   "tmin": 21.5,
-   "rain_mm": 2.4,
-   "rain_prob": 51,
-   "wind_kmh": 17.4,
-   "et0_mm": 1.83,
+   "tmax": 27.8,
+   "tmin": 22.2,
+   "rain_mm": 0.6,
+   "rain_prob": 41,
+   "wind_kmh": 18.6,
+   "et0_mm": 2.8,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -126,32 +111,32 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.7,
-   "tmin": 21.4,
+   "tmax": 28.8,
+   "tmin": 21.2,
    "rain_mm": 0.0,
-   "rain_prob": 12,
-   "wind_kmh": 12.7,
-   "et0_mm": 3.81,
+   "rain_prob": 16,
+   "wind_kmh": 13.1,
+   "et0_mm": 3.87,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday_en": "Monday",
+   "weekday_ta": "திங்கள்",
+   "is_forecast": true,
+   "is_today": false,
+   "tmax": 28.6,
+   "tmin": 20.1,
+   "rain_mm": 0.0,
+   "rain_prob": 2,
+   "wind_kmh": 11.5,
+   "et0_mm": 4.0,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   }
  ],
  "recent_days": [
-  {
-   "date": "2026-11-16",
-   "weekday_en": "Monday",
-   "weekday_ta": "திங்கள்",
-   "is_forecast": false,
-   "is_today": false,
-   "tmax": 31.1,
-   "tmin": 23.0,
-   "rain_mm": 0.0,
-   "rain_prob": 18,
-   "wind_kmh": 15.9,
-   "et0_mm": 3.93,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
-  },
   {
    "date": "2026-11-17",
    "weekday_en": "Tuesday",
@@ -346,66 +331,64 @@
    "et0_mm": 3.83,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday_en": "Monday",
+   "weekday_ta": "திங்கள்",
+   "is_forecast": false,
+   "is_today": false,
+   "tmax": 28.6,
+   "tmin": 20.9,
+   "rain_mm": 0.0,
+   "rain_prob": 0,
+   "wind_kmh": 14.4,
+   "et0_mm": 4.46,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   }
  ],
  "recent_rain": {
-  "last_7_days_mm": 49.7,
+  "last_7_days_mm": 45.6,
   "last_14_days_mm": 51.1,
   "last_30_days_mm": 108.9,
-  "last_45_days_mm": 268.5,
-  "days_since_rain": 2,
-  "next_3_days_mm": 19.4,
-  "next_7_days_mm": 42.3,
-  "since_date": "2026-10-16"
+  "last_45_days_mm": 262.0,
+  "days_since_rain": 3,
+  "next_3_days_mm": 18.0,
+  "next_7_days_mm": 31.1,
+  "since_date": "2026-10-17"
  },
  "alerts": [
   {
-   "id": "soil_wetting",
-   "level": "info",
-   "date": "2026-11-30",
-   "title_en": "Soil moisture may improve",
-   "title_ta": "மண் ஈரம் கூடும் வாய்ப்பு",
-   "action_en": "Check moisture in the field before deciding on sowing. Do not rely on forecast alone.",
-   "action_ta": "விதைப்பு முடிவுக்கு முன் வயலில் மண் ஈரத்தை நேரில் சோதியுங்கள். முன்னறிவிப்பை மட்டும் நம்ப வேண்டாம்.",
-   "detail_en": "42 mm forecast in 7 days after 50 mm last week.",
-   "detail_ta": "கடந்த வாரம் 50 மி.மீ; அடுத்த 7 நாட்களில் 42 மி.மீ எதிர்பார்ப்பு."
-  },
-  {
    "id": "rain_moderate",
    "level": "info",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "title_en": "Rain expected",
    "title_ta": "மழை எதிர்பார்ப்பு",
    "action_en": "Do spraying and fertiliser after the rain, not before.",
    "action_ta": "மருந்து தெளித்தல், உரமிடுதலை மழைக்குப் பிறகு செய்யுங்கள்.",
-   "detail_en": "About 19 mm expected over the next 3 days.",
-   "detail_ta": "அடுத்த 3 நாட்களில் சுமார் 19 மி.மீ மழை எதிர்பார்க்கப்படுகிறது."
+   "detail_en": "About 18 mm expected over the next 3 days.",
+   "detail_ta": "அடுத்த 3 நாட்களில் சுமார் 18 மி.மீ மழை எதிர்பார்க்கப்படுகிறது."
   }
  ],
  "todays_action": {
-  "en": "Check moisture in the field before deciding on sowing. Do not rely on forecast alone.",
-  "ta": "விதைப்பு முடிவுக்கு முன் வயலில் மண் ஈரத்தை நேரில் சோதியுங்கள். முன்னறிவிப்பை மட்டும் நம்ப வேண்டாம்.",
-  "from_alert": "soil_wetting"
+  "en": "Do spraying and fertiliser after the rain, not before.",
+  "ta": "மருந்து தெளித்தல், உரமிடுதலை மழைக்குப் பிறகு செய்யுங்கள்.",
+  "from_alert": "rain_moderate"
  },
  "water": {
-  "status": "ok",
-  "moisture_pct": 62,
-  "deficit_mm": 16.9,
+  "status": "soon",
+  "moisture_pct": 52,
+  "deficit_mm": 20.9,
   "taw_mm": 44.0,
   "raw_mm": 22.0,
   "irrigate_mm": 0,
   "litres_per_acre": 0,
-  "rain_next_2_days_mm": 8.0,
-  "next_need_in_days": null,
-  "text_en": "No irrigation needed. Soil moisture is about 62%. Not needed in the next 7 days unless the forecast changes.",
-  "text_ta": "பாசனம் தேவையில்லை. மண் ஈரம் சுமார் 62%. முன்னறிவிப்பு மாறாவிட்டால் அடுத்த 7 நாட்களுக்குத் தேவையில்லை.",
+  "rain_next_2_days_mm": 8.8,
+  "next_need_in_days": 0,
+  "text_en": "No irrigation today. Soil moisture is about 52%; watering will likely be needed tomorrow.",
+  "text_ta": "இன்று பாசனம் தேவையில்லை. மண் ஈரம் சுமார் 52%; நாளை பாசனம் தேவைப்படலாம்.",
   "history": [
-   {
-    "date": "2026-11-16",
-    "deficit_mm": 26.2,
-    "rain_mm": 0.0,
-    "use_mm": 3.5
-   },
    {
     "date": "2026-11-17",
     "deficit_mm": 29.7,
@@ -483,36 +466,42 @@
     "deficit_mm": 16.9,
     "rain_mm": 0.0,
     "use_mm": 3.4
+   },
+   {
+    "date": "2026-11-30",
+    "deficit_mm": 20.9,
+    "rain_mm": 0.0,
+    "use_mm": 4.0
    }
   ],
   "projection": [
    {
-    "date": "2026-11-30",
-    "deficit_mm": 20.8
-   },
-   {
     "date": "2026-12-01",
-    "deficit_mm": 15.8
+    "deficit_mm": 24.2
    },
    {
     "date": "2026-12-02",
-    "deficit_mm": 6.8
+    "deficit_mm": 17.8
    },
    {
     "date": "2026-12-03",
-    "deficit_mm": 1.1
+    "deficit_mm": 12.3
    },
    {
     "date": "2026-12-04",
-    "deficit_mm": 0.0
+    "deficit_mm": 1.9
    },
    {
     "date": "2026-12-05",
-    "deficit_mm": 0.0
+    "deficit_mm": 4.4
    },
    {
     "date": "2026-12-06",
-    "deficit_mm": 3.4
+    "deficit_mm": 7.9
+   },
+   {
+    "date": "2026-12-07",
+    "deficit_mm": 11.5
    }
   ],
   "check_en": "Check by hand: squeeze soil from 10 cm deep. If it will not hold a ball, it is dry.",
