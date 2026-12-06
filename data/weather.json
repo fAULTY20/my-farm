@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T01:00:11+05:30",
+ "generated_at": "2026-12-07T04:17:30+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,12 +7,12 @@
  },
  "today": "2026-12-07",
  "current": {
-  "temp_c": 22.8,
-  "humidity_pct": 95,
-  "wind_kmh": 12.3,
+  "temp_c": 21.6,
+  "humidity_pct": 94,
+  "wind_kmh": 10.9,
   "rain_now_mm": 0.0,
-  "weather_en": "Clear sky",
-  "weather_ta": "தெளிவான வானம்"
+  "weather_en": "Partly cloudy",
+  "weather_ta": "பகுதி மேகமூட்டம்"
  },
  "today_summary": {
   "date": "2026-12-07",
