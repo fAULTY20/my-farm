@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:21:35+05:30",
+ "generated_at": "2026-12-09T13:29:41+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,12 +7,12 @@
  },
  "today": "2026-12-09",
  "current": {
-  "temp_c": 20.8,
-  "humidity_pct": 92,
-  "wind_kmh": 6.6,
+  "temp_c": 28.1,
+  "humidity_pct": 59,
+  "wind_kmh": 17.8,
   "rain_now_mm": 0.0,
-  "weather_en": "Clear sky",
-  "weather_ta": "தெளிவான வானம்"
+  "weather_en": "Partly cloudy",
+  "weather_ta": "பகுதி மேகமூட்டம்"
  },
  "today_summary": {
   "date": "2026-12-09",
@@ -20,12 +20,12 @@
   "weekday_ta": "புதன்",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 28.1,
-  "tmin": 19.8,
+  "tmax": 28.5,
+  "tmin": 20.2,
   "rain_mm": 0.0,
   "rain_prob": 0,
-  "wind_kmh": 18.6,
-  "et0_mm": 4.28,
+  "wind_kmh": 18.3,
+  "et0_mm": 4.27,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
  },
@@ -36,12 +36,12 @@
    "weekday_ta": "புதன்",
    "is_forecast": true,
    "is_today": true,
-   "tmax": 28.1,
-   "tmin": 19.8,
+   "tmax": 28.5,
+   "tmin": 20.2,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 18.6,
-   "et0_mm": 4.28,
+   "wind_kmh": 18.3,
+   "et0_mm": 4.27,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -51,12 +51,12 @@
    "weekday_ta": "வியாழன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.5,
+   "tmax": 28.6,
    "tmin": 20.7,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 17.6,
-   "et0_mm": 4.07,
+   "wind_kmh": 18.9,
+   "et0_mm": 4.05,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -66,12 +66,12 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.4,
-   "tmin": 19.7,
+   "tmax": 28.1,
+   "tmin": 19.6,
    "rain_mm": 0.0,
-   "rain_prob": 0,
-   "wind_kmh": 14.4,
-   "et0_mm": 4.14,
+   "rain_prob": 2,
+   "wind_kmh": 14.3,
+   "et0_mm": 4.01,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -81,12 +81,12 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.5,
+   "tmax": 28.4,
    "tmin": 18.6,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 12.8,
-   "et0_mm": 4.06,
+   "wind_kmh": 13.1,
+   "et0_mm": 4.12,
    "weather_en": "Fog",
    "weather_ta": "மூடுபனி"
   },
@@ -96,12 +96,12 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.1,
-   "tmin": 19.2,
+   "tmax": 29.2,
+   "tmin": 18.9,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 8.5,
-   "et0_mm": 4.23,
+   "wind_kmh": 8.4,
+   "et0_mm": 4.25,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -111,14 +111,14 @@
    "weekday_ta": "திங்கள்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 31.5,
-   "tmin": 19.8,
+   "tmax": 31.0,
+   "tmin": 19.2,
    "rain_mm": 0.0,
-   "rain_prob": 4,
-   "wind_kmh": 10.0,
-   "et0_mm": 4.33,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "rain_prob": 2,
+   "wind_kmh": 8.0,
+   "et0_mm": 4.26,
+   "weather_en": "Fog",
+   "weather_ta": "மூடுபனி"
   },
   {
    "date": "2026-12-15",
@@ -126,14 +126,14 @@
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 30.9,
-   "tmin": 22.8,
+   "tmax": 31.3,
+   "tmin": 22.6,
    "rain_mm": 0.0,
    "rain_prob": 11,
-   "wind_kmh": 7.6,
-   "et0_mm": 3.76,
-   "weather_en": "Fog",
-   "weather_ta": "மூடுபனி"
+   "wind_kmh": 11.2,
+   "et0_mm": 3.84,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   }
  ],
  "recent_days": [
@@ -485,19 +485,19 @@
    },
    {
     "date": "2026-12-11",
-    "deficit_mm": 32.7
+    "deficit_mm": 32.5
    },
    {
     "date": "2026-12-12",
-    "deficit_mm": 36.3
+    "deficit_mm": 36.2
    },
    {
     "date": "2026-12-13",
-    "deficit_mm": 40.1
+    "deficit_mm": 40.0
    },
    {
     "date": "2026-12-14",
-    "deficit_mm": 44.0
+    "deficit_mm": 43.9
    },
    {
     "date": "2026-12-15",
