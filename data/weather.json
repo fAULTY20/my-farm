@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:16:55+05:30",
+ "generated_at": "2026-12-11T13:34:37+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,9 +7,9 @@
  },
  "today": "2026-12-11",
  "current": {
-  "temp_c": 26.0,
-  "humidity_pct": 68,
-  "wind_kmh": 14.5,
+  "temp_c": 28.3,
+  "humidity_pct": 58,
+  "wind_kmh": 16.1,
   "rain_now_mm": 0.0,
   "weather_en": "Clear sky",
   "weather_ta": "தெளிவான வானம்"
@@ -20,12 +20,12 @@
   "weekday_ta": "வெள்ளி",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 28.4,
-  "tmin": 20.1,
+  "tmax": 28.3,
+  "tmin": 20.3,
   "rain_mm": 0.0,
   "rain_prob": 0,
-  "wind_kmh": 14.9,
-  "et0_mm": 4.21,
+  "wind_kmh": 16.9,
+  "et0_mm": 4.1,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
  },
@@ -36,12 +36,12 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": true,
-   "tmax": 28.4,
-   "tmin": 20.1,
+   "tmax": 28.3,
+   "tmin": 20.3,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 14.9,
-   "et0_mm": 4.21,
+   "wind_kmh": 16.9,
+   "et0_mm": 4.1,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -51,14 +51,14 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.6,
-   "tmin": 18.9,
+   "tmax": 28.4,
+   "tmin": 19.2,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 11.8,
-   "et0_mm": 3.95,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "wind_kmh": 13.4,
+   "et0_mm": 3.78,
+   "weather_en": "Fog",
+   "weather_ta": "மூடுபனி"
   },
   {
    "date": "2026-12-13",
@@ -66,12 +66,12 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.8,
-   "tmin": 19.5,
+   "tmax": 29.3,
+   "tmin": 19.4,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 9.9,
-   "et0_mm": 4.22,
+   "wind_kmh": 10.4,
+   "et0_mm": 3.56,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -81,12 +81,12 @@
    "weekday_ta": "திங்கள்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 31.8,
+   "tmax": 30.4,
    "tmin": 21.5,
    "rain_mm": 0.0,
    "rain_prob": 6,
-   "wind_kmh": 12.8,
-   "et0_mm": 4.05,
+   "wind_kmh": 12.9,
+   "et0_mm": 3.39,
    "weather_en": "Fog",
    "weather_ta": "மூடுபனி"
   },
@@ -96,14 +96,14 @@
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 30.6,
-   "tmin": 22.5,
+   "tmax": 31.5,
+   "tmin": 23.3,
    "rain_mm": 0.0,
    "rain_prob": 10,
-   "wind_kmh": 12.3,
-   "et0_mm": 3.94,
-   "weather_en": "Fog",
-   "weather_ta": "மூடுபனி"
+   "wind_kmh": 11.6,
+   "et0_mm": 4.13,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   },
   {
    "date": "2026-12-16",
@@ -111,14 +111,14 @@
    "weekday_ta": "புதன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.6,
-   "tmin": 20.5,
-   "rain_mm": 0.0,
+   "tmax": 30.2,
+   "tmin": 21.1,
+   "rain_mm": 0.3,
    "rain_prob": 6,
-   "wind_kmh": 14.7,
-   "et0_mm": 4.24,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "wind_kmh": 14.9,
+   "et0_mm": 4.44,
+   "weather_en": "Drizzle",
+   "weather_ta": "தூறல்"
   },
   {
    "date": "2026-12-17",
@@ -126,12 +126,12 @@
    "weekday_ta": "வியாழன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 30.0,
-   "tmin": 20.2,
+   "tmax": 29.6,
+   "tmin": 20.3,
    "rain_mm": 0.0,
    "rain_prob": 2,
-   "wind_kmh": 11.5,
-   "et0_mm": 4.51,
+   "wind_kmh": 13.3,
+   "et0_mm": 4.5,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   }
@@ -355,7 +355,7 @@
   "last_45_days_mm": 134.9,
   "days_since_rain": 7,
   "next_3_days_mm": 0.0,
-  "next_7_days_mm": 0.0,
+  "next_7_days_mm": 0.3,
   "since_date": "2026-10-27"
  },
  "alerts": [
@@ -373,13 +373,13 @@
   {
    "id": "spray_window",
    "level": "info",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "title_en": "Good day for spraying",
    "title_ta": "மருந்து தெளிக்க ஏற்ற நாள்",
    "action_en": "Low rain chance and light wind. Spray early morning or late afternoon.",
    "action_ta": "மழை வாய்ப்பு குறைவு, காற்று மிதம். காலை அல்லது மாலை நேரத்தில் தெளிக்கவும்.",
-   "detail_en": "Best: today.",
-   "detail_ta": "சிறந்த நாள்: இன்று."
+   "detail_en": "Best: tomorrow.",
+   "detail_ta": "சிறந்த நாள்: நாளை."
   }
  ],
  "todays_action": {
@@ -488,19 +488,19 @@
   "projection": [
    {
     "date": "2026-12-11",
-    "deficit_mm": 32.7
+    "deficit_mm": 32.6
    },
    {
     "date": "2026-12-12",
-    "deficit_mm": 36.3
+    "deficit_mm": 36.0
    },
    {
     "date": "2026-12-13",
-    "deficit_mm": 40.1
+    "deficit_mm": 39.2
    },
    {
     "date": "2026-12-14",
-    "deficit_mm": 43.7
+    "deficit_mm": 42.3
    },
    {
     "date": "2026-12-15",
