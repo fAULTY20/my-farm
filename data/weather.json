@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:58:18+05:30",
+ "generated_at": "2026-12-14T16:32:01+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,9 +7,9 @@
  },
  "today": "2026-12-14",
  "current": {
-  "temp_c": 28.7,
-  "humidity_pct": 68,
-  "wind_kmh": 9.7,
+  "temp_c": 30.4,
+  "humidity_pct": 61,
+  "wind_kmh": 7.4,
   "rain_now_mm": 0.0,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
@@ -20,14 +20,14 @@
   "weekday_ta": "திங்கள்",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 30.9,
+  "tmax": 30.8,
   "tmin": 23.0,
-  "rain_mm": 4.3,
+  "rain_mm": 0.6,
   "rain_prob": 45,
-  "wind_kmh": 14.6,
-  "et0_mm": 3.15,
-  "weather_en": "Rain",
-  "weather_ta": "மழை"
+  "wind_kmh": 17.3,
+  "et0_mm": 2.98,
+  "weather_en": "Drizzle",
+  "weather_ta": "தூறல்"
  },
  "forecast": [
   {
@@ -36,14 +36,14 @@
    "weekday_ta": "திங்கள்",
    "is_forecast": true,
    "is_today": true,
-   "tmax": 30.9,
+   "tmax": 30.8,
    "tmin": 23.0,
-   "rain_mm": 4.3,
+   "rain_mm": 0.6,
    "rain_prob": 45,
-   "wind_kmh": 14.6,
-   "et0_mm": 3.15,
-   "weather_en": "Rain",
-   "weather_ta": "மழை"
+   "wind_kmh": 17.3,
+   "et0_mm": 2.98,
+   "weather_en": "Drizzle",
+   "weather_ta": "தூறல்"
   },
   {
    "date": "2026-12-15",
@@ -51,12 +51,12 @@
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 30.3,
-   "tmin": 22.8,
-   "rain_mm": 4.0,
+   "tmax": 30.0,
+   "tmin": 23.0,
+   "rain_mm": 3.7,
    "rain_prob": 63,
-   "wind_kmh": 14.8,
-   "et0_mm": 3.5,
+   "wind_kmh": 13.7,
+   "et0_mm": 3.36,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -67,13 +67,13 @@
    "is_forecast": true,
    "is_today": false,
    "tmax": 29.7,
-   "tmin": 21.2,
-   "rain_mm": 0.4,
+   "tmin": 21.4,
+   "rain_mm": 0.0,
    "rain_prob": 5,
-   "wind_kmh": 15.0,
-   "et0_mm": 4.33,
-   "weather_en": "Drizzle",
-   "weather_ta": "தூறல்"
+   "wind_kmh": 14.7,
+   "et0_mm": 4.18,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   },
   {
    "date": "2026-12-17",
@@ -81,12 +81,12 @@
    "weekday_ta": "வியாழன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.4,
-   "tmin": 20.6,
+   "tmax": 29.5,
+   "tmin": 20.4,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 15.1,
-   "et0_mm": 4.35,
+   "wind_kmh": 14.2,
+   "et0_mm": 4.31,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -96,12 +96,12 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.8,
-   "tmin": 20.7,
+   "tmax": 29.5,
+   "tmin": 21.0,
    "rain_mm": 0.0,
    "rain_prob": 2,
    "wind_kmh": 12.9,
-   "et0_mm": 4.18,
+   "et0_mm": 4.21,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -111,14 +111,14 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.7,
-   "tmin": 20.6,
+   "tmax": 29.6,
+   "tmin": 19.4,
    "rain_mm": 0.0,
    "rain_prob": 6,
-   "wind_kmh": 12.5,
-   "et0_mm": 4.44,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "wind_kmh": 14.7,
+   "et0_mm": 4.62,
+   "weather_en": "Fog",
+   "weather_ta": "மூடுபனி"
   },
   {
    "date": "2026-12-20",
@@ -126,12 +126,12 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.3,
-   "tmin": 20.4,
+   "tmax": 29.2,
+   "tmin": 20.1,
    "rain_mm": 0.0,
    "rain_prob": 8,
-   "wind_kmh": 13.6,
-   "et0_mm": 4.34,
+   "wind_kmh": 15.4,
+   "et0_mm": 4.27,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   }
@@ -353,9 +353,9 @@
   "last_14_days_mm": 26.0,
   "last_30_days_mm": 77.2,
   "last_45_days_mm": 134.9,
-  "days_since_rain": 0,
-  "next_3_days_mm": 8.7,
-  "next_7_days_mm": 8.7,
+  "days_since_rain": 10,
+  "next_3_days_mm": 4.3,
+  "next_7_days_mm": 4.3,
   "since_date": "2026-10-30"
  },
  "alerts": [
@@ -369,6 +369,17 @@
    "action_ta": "பயிர் இருந்தால் இன்று சுமார் 38 மி.மீ பாசனம் செய்யுங்கள், 2 முறையாகப் பிரித்து.",
    "detail_en": "Soil moisture about 13%.",
    "detail_ta": "மண் ஈரம் சுமார் 13%."
+  },
+  {
+   "id": "dry_spell",
+   "level": "watch",
+   "date": "2026-12-14",
+   "title_en": "Dry spell continues",
+   "title_ta": "வறண்ட காலம் தொடர்கிறது",
+   "action_en": "Check soil moisture by hand. If a crop is standing, plan well irrigation.",
+   "action_ta": "மண் ஈரத்தை கையால் சோதியுங்கள். பயிர் இருந்தால் கிணற்றுப் பாசனத்தை திட்டமிடுங்கள்.",
+   "detail_en": "10 days since a rain day; little rain forecast.",
+   "detail_ta": "கடைசி மழைக்குப் பிறகு 10 நாட்கள்; வரும் நாட்களில் குறைந்த மழை."
   },
   {
    "id": "spray_window",
@@ -395,7 +406,7 @@
   "raw_mm": 22.0,
   "irrigate_mm": 38,
   "litres_per_acre": 154000,
-  "rain_next_2_days_mm": 8.3,
+  "rain_next_2_days_mm": 3.7,
   "next_need_in_days": 0,
   "text_en": "Soil is dry (stored water about 13%). If a crop is standing, irrigate today: about 38 mm, roughly 154,000 litres per acre. On this sandy soil, give it in 2 smaller turns.",
   "text_ta": "மண் காய்ந்துவிட்டது (ஈரம் சுமார் 13%). பயிர் இருந்தால் இன்று பாசனம் செய்யுங்கள்: சுமார் 38 மி.மீ, ஏக்கருக்கு சுமார் 154,000 லிட்டர். இந்த மணல் மண்ணில் 2 முறையாகப் பிரித்துக் கொடுங்கள்.",
@@ -488,19 +499,19 @@
   "projection": [
    {
     "date": "2026-12-14",
-    "deficit_mm": 37.0
+    "deficit_mm": 41.1
    },
    {
     "date": "2026-12-15",
-    "deficit_mm": 36.1
+    "deficit_mm": 40.4
    },
    {
     "date": "2026-12-16",
-    "deficit_mm": 40.0
+    "deficit_mm": 44.0
    },
    {
     "date": "2026-12-17",
-    "deficit_mm": 43.9
+    "deficit_mm": 44.0
    },
    {
     "date": "2026-12-18",
