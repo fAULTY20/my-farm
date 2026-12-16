@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:12:23+05:30",
+ "generated_at": "2026-12-16T15:49:47+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,9 +7,9 @@
  },
  "today": "2026-12-16",
  "current": {
-  "temp_c": 30.3,
-  "humidity_pct": 50,
-  "wind_kmh": 13.1,
+  "temp_c": 29.9,
+  "humidity_pct": 51,
+  "wind_kmh": 13.4,
   "rain_now_mm": 0.0,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
