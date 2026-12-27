@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:23:56+05:30",
+ "generated_at": "2026-12-27T23:00:31+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,12 +7,12 @@
  },
  "today": "2026-12-27",
  "current": {
-  "temp_c": 23.9,
-  "humidity_pct": 79,
-  "wind_kmh": 13.2,
+  "temp_c": 23.1,
+  "humidity_pct": 87,
+  "wind_kmh": 10.0,
   "rain_now_mm": 0.0,
-  "weather_en": "Partly cloudy",
-  "weather_ta": "பகுதி மேகமூட்டம்"
+  "weather_en": "Clear sky",
+  "weather_ta": "தெளிவான வானம்"
  },
  "today_summary": {
   "date": "2026-12-27",
@@ -20,12 +20,12 @@
   "weekday_ta": "ஞாயிறு",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 29.5,
-  "tmin": 21.9,
+  "tmax": 29.4,
+  "tmin": 22.2,
   "rain_mm": 0.0,
-  "rain_prob": 8,
-  "wind_kmh": 15.4,
-  "et0_mm": 4.47,
+  "rain_prob": 9,
+  "wind_kmh": 16.7,
+  "et0_mm": 4.02,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
  },
@@ -36,12 +36,12 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": true,
-   "tmax": 29.5,
-   "tmin": 21.9,
+   "tmax": 29.4,
+   "tmin": 22.2,
    "rain_mm": 0.0,
-   "rain_prob": 8,
-   "wind_kmh": 15.4,
-   "et0_mm": 4.47,
+   "rain_prob": 9,
+   "wind_kmh": 16.7,
+   "et0_mm": 4.02,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -51,14 +51,14 @@
    "weekday_ta": "திங்கள்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.2,
-   "tmin": 20.9,
-   "rain_mm": 0.0,
-   "rain_prob": 25,
-   "wind_kmh": 12.5,
-   "et0_mm": 3.12,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "tmax": 28.8,
+   "tmin": 21.0,
+   "rain_mm": 1.7,
+   "rain_prob": 44,
+   "wind_kmh": 15.5,
+   "et0_mm": 2.83,
+   "weather_en": "Drizzle",
+   "weather_ta": "தூறல்"
   },
   {
    "date": "2026-12-29",
@@ -66,14 +66,14 @@
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.4,
-   "tmin": 23.1,
-   "rain_mm": 5.6,
-   "rain_prob": 84,
+   "tmax": 29.7,
+   "tmin": 22.8,
+   "rain_mm": 6.6,
+   "rain_prob": 88,
    "wind_kmh": 16.6,
-   "et0_mm": 2.91,
-   "weather_en": "Drizzle",
-   "weather_ta": "தூறல்"
+   "et0_mm": 2.97,
+   "weather_en": "Rain",
+   "weather_ta": "மழை"
   },
   {
    "date": "2026-12-30",
@@ -81,12 +81,12 @@
    "weekday_ta": "புதன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.6,
-   "tmin": 22.3,
-   "rain_mm": 3.9,
-   "rain_prob": 81,
-   "wind_kmh": 17.3,
-   "et0_mm": 2.8,
+   "tmax": 28.8,
+   "tmin": 22.7,
+   "rain_mm": 2.8,
+   "rain_prob": 57,
+   "wind_kmh": 17.9,
+   "et0_mm": 2.78,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -96,12 +96,12 @@
    "weekday_ta": "வியாழன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.5,
-   "tmin": 21.1,
-   "rain_mm": 0.6,
-   "rain_prob": 29,
-   "wind_kmh": 17.1,
-   "et0_mm": 4.31,
+   "tmax": 29.4,
+   "tmin": 21.5,
+   "rain_mm": 0.1,
+   "rain_prob": 19,
+   "wind_kmh": 16.7,
+   "et0_mm": 4.3,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -111,14 +111,14 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.1,
-   "tmin": 20.7,
-   "rain_mm": 0.3,
-   "rain_prob": 16,
-   "wind_kmh": 18.4,
-   "et0_mm": 3.6,
-   "weather_en": "Drizzle",
-   "weather_ta": "தூறல்"
+   "tmax": 29.2,
+   "tmin": 21.0,
+   "rain_mm": 0.0,
+   "rain_prob": 6,
+   "wind_kmh": 18.2,
+   "et0_mm": 3.83,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   },
   {
    "date": "2027-01-02",
@@ -126,12 +126,12 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.9,
+   "tmax": 29.3,
    "tmin": 20.1,
    "rain_mm": 0.6,
-   "rain_prob": 4,
-   "wind_kmh": 19.1,
-   "et0_mm": 3.92,
+   "rain_prob": 16,
+   "wind_kmh": 18.0,
+   "et0_mm": 3.84,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   }
@@ -354,8 +354,8 @@
   "last_30_days_mm": 35.8,
   "last_45_days_mm": 79.8,
   "days_since_rain": 23,
-  "next_3_days_mm": 5.6,
-  "next_7_days_mm": 11.0,
+  "next_3_days_mm": 8.3,
+  "next_7_days_mm": 11.8,
   "since_date": "2026-11-12"
  },
  "alerts": [
@@ -485,15 +485,15 @@
    },
    {
     "date": "2026-12-29",
-    "deficit_mm": 41.0
+    "deficit_mm": 40.1
    },
    {
     "date": "2026-12-30",
-    "deficit_mm": 39.6
+    "deficit_mm": 39.8
    },
    {
     "date": "2026-12-31",
-    "deficit_mm": 43.5
+    "deficit_mm": 43.6
    },
    {
     "date": "2027-01-01",
