@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:22:23+05:30",
+ "generated_at": "2027-01-01T09:35:51+05:30",
  "source": "Open-Meteo (model forecast + recent model data)",
  "location": {
   "lat": 10.514043,
@@ -7,9 +7,9 @@
  },
  "today": "2027-01-01",
  "current": {
-  "temp_c": 22.5,
-  "humidity_pct": 95,
-  "wind_kmh": 13.3,
+  "temp_c": 25.9,
+  "humidity_pct": 72,
+  "wind_kmh": 18.0,
   "rain_now_mm": 0.0,
   "weather_en": "Partly cloudy",
   "weather_ta": "பகுதி மேகமூட்டம்"
@@ -20,14 +20,14 @@
   "weekday_ta": "வெள்ளி",
   "is_forecast": true,
   "is_today": true,
-  "tmax": 29.7,
-  "tmin": 21.9,
-  "rain_mm": 0.1,
-  "rain_prob": 16,
-  "wind_kmh": 18.8,
-  "et0_mm": 4.02,
-  "weather_en": "Drizzle",
-  "weather_ta": "தூறல்"
+  "tmax": 29.6,
+  "tmin": 21.5,
+  "rain_mm": 0.0,
+  "rain_prob": 14,
+  "wind_kmh": 19.6,
+  "et0_mm": 4.05,
+  "weather_en": "Partly cloudy",
+  "weather_ta": "பகுதி மேகமூட்டம்"
  },
  "forecast": [
   {
@@ -36,14 +36,14 @@
    "weekday_ta": "வெள்ளி",
    "is_forecast": true,
    "is_today": true,
-   "tmax": 29.7,
-   "tmin": 21.9,
-   "rain_mm": 0.1,
-   "rain_prob": 16,
-   "wind_kmh": 18.8,
-   "et0_mm": 4.02,
-   "weather_en": "Drizzle",
-   "weather_ta": "தூறல்"
+   "tmax": 29.6,
+   "tmin": 21.5,
+   "rain_mm": 0.0,
+   "rain_prob": 14,
+   "wind_kmh": 19.6,
+   "et0_mm": 4.05,
+   "weather_en": "Partly cloudy",
+   "weather_ta": "பகுதி மேகமூட்டம்"
   },
   {
    "date": "2027-01-02",
@@ -51,14 +51,14 @@
    "weekday_ta": "சனி",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 28.9,
-   "tmin": 20.4,
-   "rain_mm": 0.0,
-   "rain_prob": 2,
-   "wind_kmh": 18.1,
-   "et0_mm": 4.34,
-   "weather_en": "Partly cloudy",
-   "weather_ta": "பகுதி மேகமூட்டம்"
+   "tmax": 29.0,
+   "tmin": 20.9,
+   "rain_mm": 0.1,
+   "rain_prob": 12,
+   "wind_kmh": 18.9,
+   "et0_mm": 4.08,
+   "weather_en": "Drizzle",
+   "weather_ta": "தூறல்"
   },
   {
    "date": "2027-01-03",
@@ -66,12 +66,12 @@
    "weekday_ta": "ஞாயிறு",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.2,
-   "tmin": 20.7,
+   "tmax": 29.1,
+   "tmin": 20.5,
    "rain_mm": 0.0,
    "rain_prob": 0,
-   "wind_kmh": 17.2,
-   "et0_mm": 4.13,
+   "wind_kmh": 16.8,
+   "et0_mm": 4.29,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -81,12 +81,12 @@
    "weekday_ta": "திங்கள்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.2,
-   "tmin": 21.3,
+   "tmax": 28.9,
+   "tmin": 21.7,
    "rain_mm": 0.0,
-   "rain_prob": 4,
-   "wind_kmh": 12.7,
-   "et0_mm": 3.38,
+   "rain_prob": 8,
+   "wind_kmh": 12.9,
+   "et0_mm": 3.09,
    "weather_en": "Partly cloudy",
    "weather_ta": "பகுதி மேகமூட்டம்"
   },
@@ -96,12 +96,12 @@
    "weekday_ta": "செவ்வாய்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 29.7,
+   "tmax": 29.9,
    "tmin": 22.9,
-   "rain_mm": 3.3,
+   "rain_mm": 3.6,
    "rain_prob": 67,
-   "wind_kmh": 16.1,
-   "et0_mm": 3.25,
+   "wind_kmh": 16.7,
+   "et0_mm": 3.38,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -111,12 +111,12 @@
    "weekday_ta": "புதன்",
    "is_forecast": true,
    "is_today": false,
-   "tmax": 30.1,
+   "tmax": 30.5,
    "tmin": 22.9,
-   "rain_mm": 6.9,
-   "rain_prob": 84,
-   "wind_kmh": 15.2,
-   "et0_mm": 3.14,
+   "rain_mm": 7.5,
+   "rain_prob": 71,
+   "wind_kmh": 14.2,
+   "et0_mm": 3.32,
    "weather_en": "Drizzle",
    "weather_ta": "தூறல்"
   },
@@ -129,7 +129,7 @@
    "tmax": 30.0,
    "tmin": 22.2,
    "rain_mm": 6.6,
-   "rain_prob": 60,
+   "rain_prob": 59,
    "wind_kmh": 12.9,
    "et0_mm": 3.38,
    "weather_en": "Drizzle",
@@ -355,7 +355,7 @@
   "last_45_days_mm": 84.0,
   "days_since_rain": 28,
   "next_3_days_mm": 0.1,
-  "next_7_days_mm": 16.9,
+  "next_7_days_mm": 17.8,
   "since_date": "2026-11-17"
  },
  "alerts": [
@@ -493,15 +493,15 @@
    },
    {
     "date": "2027-01-05",
-    "deficit_mm": 43.6
+    "deficit_mm": 43.4
    },
    {
     "date": "2027-01-06",
-    "deficit_mm": 39.6
+    "deficit_mm": 38.9
    },
    {
     "date": "2027-01-07",
-    "deficit_mm": 36.0
+    "deficit_mm": 35.4
    }
   ],
   "check_en": "Check by hand: squeeze soil from 10 cm deep. If it will not hold a ball, it is dry.",
